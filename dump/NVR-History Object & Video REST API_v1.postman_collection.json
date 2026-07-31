@@ -1,0 +1,2386 @@
+{
+  "info": {
+    "_postman_id": "bac55ce9-2cb0-46dd-8c7f-008b3978d936",
+    "name": "NVR-History Object & Video REST API_v1",
+    "description": "RESTful API for accessing object history, images, and video files. All endpoints require JWT authentication via Bearer token.\n",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "1224324"
+  },
+  "item": [
+    {
+      "name": "history-object",
+      "item": [
+        {
+          "name": "Get history object data (JSON list)",
+          "request": {
+            "auth": {
+              "type": "jwt",
+              "jwt": [
+                {
+                  "key": "secret",
+                  "value": "In!54nG47Ra|-|45$14jAng4n80COrExtraCharactersToMakeIt256BitsLong",
+                  "type": "string"
+                },
+                {
+                  "key": "algorithm",
+                  "value": "HS256",
+                  "type": "string"
+                },
+                {
+                  "key": "isSecretBase64Encoded",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "payload",
+                  "value": "{}",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "queryParamKey",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "header",
+                  "value": "{}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{url}}/history-object?guid=acd19678a21d96936f37&id=73918&type=json&start=2026-07-27T13:00:00%2B07:00&end=2026-07-27T14:00:00%2B07:00",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "history-object"
+              ],
+              "query": [
+                {
+                  "key": "guid",
+                  "value": "acd19678a21d96936f37",
+                  "description": "(Required) "
+                },
+                {
+                  "key": "id",
+                  "value": "73918",
+                  "description": "(Required) "
+                },
+                {
+                  "key": "type",
+                  "value": "json",
+                  "description": "(Required) "
+                },
+                {
+                  "key": "start",
+                  "value": "2026-07-27T13:00:00%2B07:00",
+                  "description": "(Required) "
+                },
+                {
+                  "key": "end",
+                  "value": "2026-07-27T14:00:00%2B07:00",
+                  "description": "(Required) "
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "description": "Added as a part of security scheme: bearer",
+                    "key": "Authorization",
+                    "value": "Bearer <token>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-object?guid=irure anim nostrud dolor&id=irure anim nostrud dolor&type=irure anim nostrud dolor&start=1991-08-19T21:44:54.168Z&end=1991-08-19T21:44:54.168Z",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-object"
+                  ],
+                  "query": [
+                    {
+                      "key": "guid",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "id",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "type",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "start",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    },
+                    {
+                      "key": "end",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"code\": 45349662,\n  \"error\": true,\n  \"message\": \"nisi aute\"\n}"
+            },
+            {
+              "name": "Invalid input",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "description": "Added as a part of security scheme: bearer",
+                    "key": "Authorization",
+                    "value": "Bearer <token>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-object?guid=irure anim nostrud dolor&id=irure anim nostrud dolor&type=irure anim nostrud dolor&start=1991-08-19T21:44:54.168Z&end=1991-08-19T21:44:54.168Z",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-object"
+                  ],
+                  "query": [
+                    {
+                      "key": "guid",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "id",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "type",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "start",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    },
+                    {
+                      "key": "end",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    }
+                  ]
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"code\": 723058,\n  \"error\": false,\n  \"message\": \"consectetur adipisicing nostrud Lorem\",\n  \"data\": {}\n}"
+            },
+            {
+              "name": "Unauthorized",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "description": "Added as a part of security scheme: bearer",
+                    "key": "Authorization",
+                    "value": "Bearer <token>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-object?guid=irure anim nostrud dolor&id=irure anim nostrud dolor&type=irure anim nostrud dolor&start=1991-08-19T21:44:54.168Z&end=1991-08-19T21:44:54.168Z",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-object"
+                  ],
+                  "query": [
+                    {
+                      "key": "guid",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "id",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "type",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "start",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    },
+                    {
+                      "key": "end",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    }
+                  ]
+                }
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"code\": 723058,\n  \"error\": false,\n  \"message\": \"consectetur adipisicing nostrud Lorem\",\n  \"data\": {}\n}"
+            },
+            {
+              "name": "Get history object data (JSON list)",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-object?guid=acd19619abe19693b50c&id=56717&type=json&start=2025-07-16T10:00:00%2B07:00&end=2025-07-16T11:00:00%2B07:00",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-object"
+                  ],
+                  "query": [
+                    {
+                      "key": "guid",
+                      "value": "acd19619abe19693b50c",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "id",
+                      "value": "56717",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "type",
+                      "value": "json",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "start",
+                      "value": "2025-07-16T10:00:00%2B07:00",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "end",
+                      "value": "2025-07-16T11:00:00%2B07:00",
+                      "description": "(Required) "
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Server",
+                  "value": "fasthttp"
+                },
+                {
+                  "key": "Date",
+                  "value": "Thu, 17 Jul 2025 05:50:39 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "3044"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"code\": 200,\n    \"data\": [\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"id\": \"1608\",\n            \"idx\": 0,\n            \"name\": \"person?(608)\",\n            \"position\": [\n                1602.6745533851815,\n                166.8823342780688,\n                1696.632340860446,\n                368.3158046830981\n            ],\n            \"speed\": 0,\n            \"time\": 1752634853.8776248,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"id\": \"1780\",\n            \"idx\": 0,\n            \"name\": \"person?(780)\",\n            \"position\": [\n                1590.6419147352572,\n                168.16384627458578,\n                1671.4810397870679,\n                345.0589698171002\n            ],\n            \"speed\": 0,\n            \"time\": 1752636137.0168083,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"id\": \"1799\",\n            \"idx\": 0,\n            \"name\": \"person?(799)\",\n            \"position\": [\n                1618.8586267381377,\n                215.47477908759666,\n                1694.0200108999936,\n                317.5257865804443\n            ],\n            \"speed\": 0,\n            \"time\": 1752636251.5140142,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"id\": \"1803\",\n            \"idx\": 0,\n            \"name\": \"person?(803)\",\n            \"position\": [\n                1589.3851228894598,\n                176.61254196553972,\n                1695.6850339325158,\n                383.24466090312325\n            ],\n            \"speed\": 0,\n            \"time\": 1752636267.243133,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"id\": \"1812\",\n            \"idx\": 0,\n            \"name\": \"person?(812)\",\n            \"position\": [\n                1487.1539195374437,\n                167.1197334657847,\n                1604.6744514655568,\n                371.05672416389206\n            ],\n            \"speed\": 0,\n            \"time\": 1752636278.0075412,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"id\": \"2007\",\n            \"idx\": 0,\n            \"name\": \"person?(7)\",\n            \"position\": [\n                1581.0992052497927,\n                186.86947127865773,\n                1671.3484063036585,\n                377.68450694844245\n            ],\n            \"speed\": 0,\n            \"time\": 1752637558.6847608,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"id\": \"2075\",\n            \"idx\": 0,\n            \"name\": \"person?(75)\",\n            \"position\": [\n                1555.5474449451444,\n                172.97313358528643,\n                1669.6738709052584,\n                379.57201013017004\n            ],\n            \"speed\": 0,\n            \"time\": 1752637813.1750436,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"id\": \"2113\",\n            \"idx\": 0,\n            \"name\": \"person?(113)\",\n            \"position\": [\n                1570.4642341727686,\n                176.42681225838214,\n                1651.2463287453857,\n                353.1483508774844\n            ],\n            \"speed\": 0,\n            \"time\": 1752637963.9673035,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"id\": \"2115\",\n            \"idx\": 0,\n            \"name\": \"person?(115)\",\n            \"position\": [\n                1596.7436663756082,\n                185.13962270933268,\n                1686.3762353218237,\n                377.39600942638015\n            ],\n            \"speed\": 0,\n            \"time\": 1752637969.7030058,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"id\": \"2130\",\n            \"idx\": 0,\n            \"name\": \"person?(130)\",\n            \"position\": [\n                1498.828889821962,\n                170.47657199347026,\n                1610.5196698899886,\n                373.97023501977714\n            ],\n            \"speed\": 0,\n            \"time\": 1752638059.4693036,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"id\": \"2145\",\n            \"idx\": 0,\n            \"name\": \"person?(145)\",\n            \"position\": [\n                1565.2885487781534,\n                187.05305926676823,\n                1665.808922891919,\n                374.60498683130896\n            ],\n            \"speed\": 0,\n            \"time\": 1752638167.953343,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"id\": \"2193\",\n            \"idx\": 0,\n            \"name\": \"person?(193)\",\n            \"position\": [\n                1562.9550577583107,\n                178.12897052290344,\n                1644.3410863566576,\n                371.0266205417409\n            ],\n            \"speed\": 0,\n            \"time\": 1752638393.991546,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        }\n    ],\n    \"error\": false,\n    \"message\": \"success\"\n}"
+            },
+            {
+              "name": "Get history object data (JSON list)",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{url}}/history-object?guid=acd19678a21d96936f37&id=73918&type=json&start=2026-07-27T13:00:00%2B07:00&end=2026-07-27T14:00:00%2B07:00",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "history-object"
+                  ],
+                  "query": [
+                    {
+                      "key": "guid",
+                      "value": "acd19678a21d96936f37",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "id",
+                      "value": "73918",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "type",
+                      "value": "json",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "start",
+                      "value": "2026-07-27T13:00:00%2B07:00",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "end",
+                      "value": "2026-07-27T14:00:00%2B07:00",
+                      "description": "(Required) "
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Server",
+                  "value": "fasthttp"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 27 Jul 2026 08:13:52 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "15742"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"code\": 200,\n    \"data\": [\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"130414398\",\n            \"id\": \"5339\",\n            \"idx\": 0,\n            \"name\": \"person?(339)\",\n            \"position\": [\n                390.8155934805078,\n                476.9894353575446,\n                696.2694346764443,\n                968.9085099413444\n            ],\n            \"speed\": 0,\n            \"time\": 1785132254.3996735,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"130418345\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                596.8207171656292,\n                338.46347847948056,\n                826.45447767699,\n                741.5726159492187\n            ],\n            \"speed\": 0,\n            \"time\": 1785132258.345554,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"130423325\",\n            \"id\": \"5341\",\n            \"idx\": 0,\n            \"name\": \"person?(341)\",\n            \"position\": [\n                386.21032159581296,\n                403.03922867471056,\n                690.8281789462103,\n                1033.7621698705823\n            ],\n            \"speed\": 0,\n            \"time\": 1785132263.326773,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"130426042\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                871.6603858696418,\n                236.94441725866335,\n                1062.5000707973873,\n                636.6987787867722\n            ],\n            \"speed\": 0,\n            \"time\": 1785132266.042184,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"130426671\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                832.1690749416127,\n                264.396633687565,\n                1055.9949660505877,\n                628.5862222873667\n            ],\n            \"speed\": 0,\n            \"time\": 1785132266.672724,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"130428026\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                844.9299481014425,\n                255.9564085378527,\n                1068.6140736553018,\n                625.3686422315236\n            ],\n            \"speed\": 0,\n            \"time\": 1785132268.0271666,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"130428500\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                843.5237751648625,\n                254.20674148339293,\n                1064.69980377661,\n                622.9545129929163\n            ],\n            \"speed\": 0,\n            \"time\": 1785132268.5018013,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"130430836\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                828.8854636249004,\n                268.08513978945626,\n                1070.0770472526044,\n                626.7905842207522\n            ],\n            \"speed\": 0,\n            \"time\": 1785132270.8379705,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"130431312\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                826.2390957260907,\n                265.7202954379277,\n                1070.4805918805948,\n                622.9639945128079\n            ],\n            \"speed\": 0,\n            \"time\": 1785132271.3136952,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"130431421\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                826.7201751227951,\n                267.9125989796803,\n                1071.3781170529815,\n                624.337705197948\n            ],\n            \"speed\": 0,\n            \"time\": 1785132271.4211154,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"130433637\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                824.4672463132202,\n                264.42022905218806,\n                1072.9258723467574,\n                622.246229522857\n            ],\n            \"speed\": 0,\n            \"time\": 1785132273.6375232,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"130433776\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                823.0741438079332,\n                269.3991207514114,\n                1071.424266302318,\n                624.9872763493458\n            ],\n            \"speed\": 0,\n            \"time\": 1785132273.7775462,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"130435476\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                823.6834064982708,\n                268.9950531548517,\n                1070.4170474931914,\n                622.3092889707332\n            ],\n            \"speed\": 0,\n            \"time\": 1785132275.4767025,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"130435841\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                824.3034069029661,\n                266.9628078628954,\n                1072.167358919028,\n                624.8238858151499\n            ],\n            \"speed\": 0,\n            \"time\": 1785132275.8415382,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"130435898\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                823.7503498941646,\n                263.5637151306811,\n                1071.7649804637674,\n                623.6298907272738\n            ],\n            \"speed\": 0,\n            \"time\": 1785132275.89957,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"130436308\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                823.3145785338518,\n                267.10311989796656,\n                1071.8927726942534,\n                626.9195109732118\n            ],\n            \"speed\": 0,\n            \"time\": 1785132276.3082762,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"130439815\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                823.407326887595,\n                267.2837576261753,\n                1071.148893462858,\n                620.7509206480493\n            ],\n            \"speed\": 0,\n            \"time\": 1785132279.8156486,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"130439957\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                823.6545502625825,\n                268.5990827287487,\n                1071.870905297456,\n                622.288936244913\n            ],\n            \"speed\": 0,\n            \"time\": 1785132279.95751,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"130454923\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                827.4038812496815,\n                263.75950792102105,\n                1072.3490650582783,\n                623.7106684041016\n            ],\n            \"speed\": 0,\n            \"time\": 1785132294.9234579,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"130455055\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                828.1253646308267,\n                274.17023222425064,\n                1072.5564461781444,\n                628.2604830447169\n            ],\n            \"speed\": 0,\n            \"time\": 1785132295.056337,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"130455250\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                826.1994260565853,\n                264.5817041888763,\n                1070.440400883406,\n                623.4381794165015\n            ],\n            \"speed\": 0,\n            \"time\": 1785132295.2507718,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"130458232\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                838.1964684829036,\n                253.4787694179425,\n                1067.621771591259,\n                631.7186993471773\n            ],\n            \"speed\": 0,\n            \"time\": 1785132298.232808,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"130500371\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                825.8463194433766,\n                271.5062530079754,\n                1064.5135626680783,\n                622.3638377940581\n            ],\n            \"speed\": 0,\n            \"time\": 1785132300.3721893,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"130500459\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                827.758212581851,\n                271.923373271448,\n                1065.4009904296536,\n                624.6106822874397\n            ],\n            \"speed\": 0,\n            \"time\": 1785132300.4598083,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"130500713\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                830.3239735458545,\n                260.08973061377435,\n                1066.9465710939703,\n                620.9261240833661\n            ],\n            \"speed\": 0,\n            \"time\": 1785132300.714233,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"130501345\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                835.9096558051021,\n                266.9562634545779,\n                1065.575789453517,\n                628.7887415027882\n            ],\n            \"speed\": 0,\n            \"time\": 1785132301.3467295,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"130504167\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                835.6309830493531,\n                265.81885544026727,\n                1064.8203378803341,\n                617.6606220994112\n            ],\n            \"speed\": 0,\n            \"time\": 1785132304.1686656,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"130508134\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                842.0444708923801,\n                269.61086087882404,\n                1076.013301901355,\n                607.7305235077823\n            ],\n            \"speed\": 0,\n            \"time\": 1785132308.1354508,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"130508667\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                844.0036565855921,\n                265.133273882458,\n                1073.8764512281664,\n                606.9713976760236\n            ],\n            \"speed\": 0,\n            \"time\": 1785132308.6686294,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"130533263\",\n            \"id\": \"5352\",\n            \"idx\": 0,\n            \"name\": \"person?(352)\",\n            \"position\": [\n                416.791462035947,\n                340.77541022081164,\n                717.7352852927675,\n                1031.6822482346497\n            ],\n            \"speed\": 0,\n            \"time\": 1785132333.264075,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"130534055\",\n            \"id\": \"5352\",\n            \"idx\": 0,\n            \"name\": \"person?(352)\",\n            \"position\": [\n                761.4785454403277,\n                267.978759479417,\n                991.2750254575305,\n                726.9368323971781\n            ],\n            \"speed\": 0,\n            \"time\": 1785132334.0550067,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"131127786\",\n            \"id\": \"5415\",\n            \"idx\": 0,\n            \"name\": \"person?(415)\",\n            \"position\": [\n                412.46609750754044,\n                361.75724282863547,\n                717.137112512606,\n                993.1531443710219\n            ],\n            \"speed\": 0,\n            \"time\": 1785132687.7863443,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"131128578\",\n            \"id\": \"5415\",\n            \"idx\": 0,\n            \"name\": \"person?(415)\",\n            \"position\": [\n                740.6306571728176,\n                291.53562041179725,\n                1019.1516306899612,\n                698.8291977258114\n            ],\n            \"speed\": 0,\n            \"time\": 1785132688.579514,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"131534790\",\n            \"id\": \"5473\",\n            \"idx\": 0,\n            \"name\": \"person?(473)\",\n            \"position\": [\n                576.1240120008331,\n                434.4902731134316,\n                825.8818915413317,\n                784.7371436717312\n            ],\n            \"speed\": 0,\n            \"time\": 1785132934.7918177,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"131535055\",\n            \"id\": \"5473\",\n            \"idx\": 0,\n            \"name\": \"person?(473)\",\n            \"position\": [\n                657.1722717023581,\n                428.61028139605605,\n                893.40527795356,\n                731.5703317003351\n            ],\n            \"speed\": 0,\n            \"time\": 1785132935.0567439,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"131626776\",\n            \"id\": \"5491\",\n            \"idx\": 0,\n            \"name\": \"person?(491)\",\n            \"position\": [\n                483.388976838988,\n                376.8068660007628,\n                734.6484619122235,\n                967.7838967490675\n            ],\n            \"speed\": 0,\n            \"time\": 1785132986.7774134,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"131628312\",\n            \"id\": \"5491\",\n            \"idx\": 0,\n            \"name\": \"person?(491)\",\n            \"position\": [\n                745.9260735312872,\n                337.04596549826636,\n                975.0203756932286,\n                702.9345065212748\n            ],\n            \"speed\": 0,\n            \"time\": 1785132988.3121426,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"131647532\",\n            \"id\": \"5496\",\n            \"idx\": 0,\n            \"name\": \"person?(496)\",\n            \"position\": [\n                658.7085951316798,\n                306.69517681567925,\n                966.4027225710801,\n                757.3401687181628\n            ],\n            \"speed\": 0,\n            \"time\": 1785133007.5323656,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"131701013\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                855.0824029472473,\n                254.3340551630599,\n                1091.1025314634348,\n                603.0682593159687\n            ],\n            \"speed\": 0,\n            \"time\": 1785133021.0143101,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"131701331\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                863.9510621507986,\n                240.29798611862446,\n                1088.1376085837849,\n                598.7635951661116\n            ],\n            \"speed\": 0,\n            \"time\": 1785133021.3317714,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"131745453\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                871.0204730230199,\n                287.43727725865654,\n                1093.490721721367,\n                558.2460918513267\n            ],\n            \"speed\": 0,\n            \"time\": 1785133065.4546301,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"131745918\",\n            \"id\": \"5340\",\n            \"idx\": 0,\n            \"name\": \"person?(340)\",\n            \"position\": [\n                872.5357958412179,\n                281.4417166142441,\n                1093.0995413708515,\n                559.1465140602204\n            ],\n            \"speed\": 0,\n            \"time\": 1785133065.9198117,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"132011448\",\n            \"id\": \"5543\",\n            \"idx\": 0,\n            \"name\": \"person?(543)\",\n            \"position\": [\n                493.10669608966543,\n                337.87555243486605,\n                813.191464924534,\n                899.0237169300219\n            ],\n            \"speed\": 0,\n            \"time\": 1785133211.449242,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"132012052\",\n            \"id\": \"5543\",\n            \"idx\": 0,\n            \"name\": \"person?(543)\",\n            \"position\": [\n                795.399352829342,\n                299.54470113437657,\n                1077.0802633363794,\n                717.7673440528677\n            ],\n            \"speed\": 0,\n            \"time\": 1785133212.0525496,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"132015451\",\n            \"id\": \"5546\",\n            \"idx\": 0,\n            \"name\": \"person?(546)\",\n            \"position\": [\n                746.0723334253894,\n                307.0920926651278,\n                1032.8807218762972,\n                732.8355698964552\n            ],\n            \"speed\": 0,\n            \"time\": 1785133215.4524622,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"132855674\",\n            \"id\": \"5673\",\n            \"idx\": 0,\n            \"name\": \"person?(673)\",\n            \"position\": [\n                411.06041175160556,\n                544.2431034295657,\n                677.6016907531115,\n                930.5334980673183\n            ],\n            \"speed\": 0,\n            \"time\": 1785133735.6745787,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"132855766\",\n            \"id\": \"5673\",\n            \"idx\": 0,\n            \"name\": \"person?(673)\",\n            \"position\": [\n                448.0225735651858,\n                504.919576051091,\n                705.2435858719062,\n                853.5253361846375\n            ],\n            \"speed\": 0,\n            \"time\": 1785133735.7667515,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"133117132\",\n            \"id\": \"5702\",\n            \"idx\": 0,\n            \"name\": \"person?(702)\",\n            \"position\": [\n                588.6403193655782,\n                468.5496980446261,\n                760.2561106061502,\n                734.6840183542473\n            ],\n            \"speed\": 0,\n            \"time\": 1785133877.133722,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"133350259\",\n            \"id\": \"5673\",\n            \"idx\": 0,\n            \"name\": \"person?(673)\",\n            \"position\": [\n                792.962691746169,\n                328.36478622050714,\n                1023.6704095369814,\n                625.9890053078334\n            ],\n            \"speed\": 0,\n            \"time\": 1785134030.260591,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"133350697\",\n            \"id\": \"5673\",\n            \"idx\": 0,\n            \"name\": \"person?(673)\",\n            \"position\": [\n                791.414802632091,\n                317.6448958687537,\n                1027.3128813849505,\n                624.9782786216751\n            ],\n            \"speed\": 0,\n            \"time\": 1785134030.6975434,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"133350969\",\n            \"id\": \"5673\",\n            \"idx\": 0,\n            \"name\": \"person?(673)\",\n            \"position\": [\n                779.2264781173683,\n                324.52966574103004,\n                1015.0070413787407,\n                654.5643091406945\n            ],\n            \"speed\": 0,\n            \"time\": 1785134030.9692547,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"133351971\",\n            \"id\": \"5673\",\n            \"idx\": 0,\n            \"name\": \"person?(673)\",\n            \"position\": [\n                786.788375904573,\n                282.45836040295836,\n                1023.9508927572534,\n                649.7953898972135\n            ],\n            \"speed\": 0,\n            \"time\": 1785134031.972603,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"133352496\",\n            \"id\": \"5673\",\n            \"idx\": 0,\n            \"name\": \"person?(673)\",\n            \"position\": [\n                729.3671461033792,\n                301.073691464038,\n                974.0731310201571,\n                736.0322866604293\n            ],\n            \"speed\": 0,\n            \"time\": 1785134032.4964633,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"133352848\",\n            \"id\": \"5673\",\n            \"idx\": 0,\n            \"name\": \"person?(673)\",\n            \"position\": [\n                707.6383850838906,\n                310.06773138827384,\n                958.1140564425448,\n                741.2099402437459\n            ],\n            \"speed\": 0,\n            \"time\": 1785134032.8493857,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"133819576\",\n            \"id\": \"5808\",\n            \"idx\": 0,\n            \"name\": \"person?(808)\",\n            \"position\": [\n                520.7240726387606,\n                397.61568197566515,\n                765.7854317971353,\n                816.3841091069846\n            ],\n            \"speed\": 0,\n            \"time\": 1785134299.577723,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"133948434\",\n            \"id\": \"5843\",\n            \"idx\": 0,\n            \"name\": \"person?(843)\",\n            \"position\": [\n                655.5936080311425,\n                446.4063574279163,\n                845.7422290390542,\n                721.0193172493438\n            ],\n            \"speed\": 0,\n            \"time\": 1785134388.4356074,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"134638677\",\n            \"id\": \"5495\",\n            \"idx\": 0,\n            \"name\": \"person?(495)\",\n            \"position\": [\n                890.7429084624307,\n                141.02818008890102,\n                1149.0618382047762,\n                643.3816808060258\n            ],\n            \"speed\": 0,\n            \"time\": 1785134798.6782987,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"in\",\n            \"distance\": 0,\n            \"file\": \"134638795\",\n            \"id\": \"5495\",\n            \"idx\": 0,\n            \"name\": \"person?(495)\",\n            \"position\": [\n                860.0074572959953,\n                156.7923571504988,\n                1128.782720900519,\n                681.248836293588\n            ],\n            \"speed\": 0,\n            \"time\": 1785134798.795222,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        },\n        {\n            \"cls\": 0,\n            \"direction\": \"out\",\n            \"distance\": 0,\n            \"file\": \"134639197\",\n            \"id\": \"5495\",\n            \"idx\": 0,\n            \"name\": \"person?(495)\",\n            \"position\": [\n                773.7489191812974,\n                166.9236345504272,\n                1072.4126877017636,\n                739.3168215371915\n            ],\n            \"speed\": 0,\n            \"time\": 1785134799.1979163,\n            \"type\": \"LineVideoCapture\",\n            \"waktu_tempuh\": 0\n        }\n    ],\n    \"error\": false,\n    \"message\": \"success\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get list of images (grouped by type)",
+          "request": {
+            "auth": {
+              "type": "jwt",
+              "jwt": [
+                {
+                  "key": "secret",
+                  "value": "In!54nG47Ra|-|45$14jAng4n80COrExtraCharactersToMakeIt256BitsLong",
+                  "type": "string"
+                },
+                {
+                  "key": "algorithm",
+                  "value": "HS256",
+                  "type": "string"
+                },
+                {
+                  "key": "isSecretBase64Encoded",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "payload",
+                  "value": "{}",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "queryParamKey",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "header",
+                  "value": "{}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{url}}/history-object/list-image?guid=acd19678a21d96936f37&id=73918&type=image&start=2026-07-27T13:00:00%2B07:00&end=2026-07-27T14:00:00%2B07:00",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "history-object",
+                "list-image"
+              ],
+              "query": [
+                {
+                  "key": "guid",
+                  "value": "acd19678a21d96936f37",
+                  "description": "(Required) "
+                },
+                {
+                  "key": "id",
+                  "value": "73918",
+                  "description": "(Required) "
+                },
+                {
+                  "key": "type",
+                  "value": "image"
+                },
+                {
+                  "key": "start",
+                  "value": "2026-07-27T13:00:00%2B07:00",
+                  "description": "(Required) "
+                },
+                {
+                  "key": "end",
+                  "value": "2026-07-27T14:00:00%2B07:00",
+                  "description": "(Required) "
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "description": "Added as a part of security scheme: bearer",
+                    "key": "Authorization",
+                    "value": "Bearer <token>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-object/list-image?guid=irure anim nostrud dolor&id=irure anim nostrud dolor&type=irure anim nostrud dolor&start=1991-08-19T21:44:54.168Z&end=1991-08-19T21:44:54.168Z",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-object",
+                    "list-image"
+                  ],
+                  "query": [
+                    {
+                      "key": "guid",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "id",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "type",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "start",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    },
+                    {
+                      "key": "end",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"code\": 80396014,\n  \"error\": true,\n  \"message\": \"commodo aliqua\",\n  \"data\": {\n    \"guid\": \"mollit Lorem qui\",\n    \"imgpath\": {\n      \"culpa_8a\": [\n        \"ullamco dolor fug\",\n        \"nisi voluptate\"\n      ]\n    }\n  }\n}"
+            },
+            {
+              "name": "Invalid input",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "description": "Added as a part of security scheme: bearer",
+                    "key": "Authorization",
+                    "value": "Bearer <token>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-object/list-image?guid=irure anim nostrud dolor&id=irure anim nostrud dolor&type=irure anim nostrud dolor&start=1991-08-19T21:44:54.168Z&end=1991-08-19T21:44:54.168Z",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-object",
+                    "list-image"
+                  ],
+                  "query": [
+                    {
+                      "key": "guid",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "id",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "type",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "start",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    },
+                    {
+                      "key": "end",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    }
+                  ]
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"code\": 723058,\n  \"error\": false,\n  \"message\": \"consectetur adipisicing nostrud Lorem\",\n  \"data\": {}\n}"
+            },
+            {
+              "name": "Unauthorized",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "description": "Added as a part of security scheme: bearer",
+                    "key": "Authorization",
+                    "value": "Bearer <token>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-object/list-image?guid=irure anim nostrud dolor&id=irure anim nostrud dolor&type=irure anim nostrud dolor&start=1991-08-19T21:44:54.168Z&end=1991-08-19T21:44:54.168Z",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-object",
+                    "list-image"
+                  ],
+                  "query": [
+                    {
+                      "key": "guid",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "id",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "type",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "start",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    },
+                    {
+                      "key": "end",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    }
+                  ]
+                }
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"code\": 723058,\n  \"error\": false,\n  \"message\": \"consectetur adipisicing nostrud Lorem\",\n  \"data\": {}\n}"
+            },
+            {
+              "name": "Get list of images (grouped by type)",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-object/list-image?guid=acd19619abe19693b50c&id=56717&type=image&start=2025-07-16T10:00:00%2B07:00&end=2025-07-16T11:00:00%2B07:00",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-object",
+                    "list-image"
+                  ],
+                  "query": [
+                    {
+                      "key": "guid",
+                      "value": "acd19619abe19693b50c",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "id",
+                      "value": "56717",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "type",
+                      "value": "image"
+                    },
+                    {
+                      "key": "start",
+                      "value": "2025-07-16T10:00:00%2B07:00",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "end",
+                      "value": "2025-07-16T11:00:00%2B07:00",
+                      "description": "(Required) "
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Server",
+                  "value": "fasthttp"
+                },
+                {
+                  "key": "Date",
+                  "value": "Thu, 17 Jul 2025 05:52:26 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "810"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"code\": 200,\n    \"data\": {\n        \"guid\": \"acd19619abe19693b50c\",\n        \"imgpath\": {\n            \"image\": [\n                \"2025071610/56717/image/100054105.jpg\",\n                \"2025071610/56717/image/102217226.jpg\",\n                \"2025071610/56717/image/102411755.jpg\",\n                \"2025071610/56717/image/102427551.jpg\",\n                \"2025071610/56717/image/102438293.jpg\",\n                \"2025071610/56717/image/104558927.jpg\",\n                \"2025071610/56717/image/105013426.jpg\",\n                \"2025071610/56717/image/105244178.jpg\",\n                \"2025071610/56717/image/105249940.jpg\",\n                \"2025071610/56717/image/105419713.jpg\",\n                \"2025071610/56717/image/105608197.jpg\",\n                \"2025071610/56717/image/105954224.jpg\",\n                \"2025071611/56717/image/110330250.jpg\",\n                \"2025071611/56717/image/110715280.jpg\",\n                \"2025071611/56717/image/113049420.jpg\",\n                \"2025071611/56717/image/113800709.jpg\",\n                \"2025071611/56717/image/113846990.jpg\",\n                \"2025071611/56717/image/115332798.jpg\"\n            ]\n        }\n    },\n    \"error\": false,\n    \"message\": \"success\"\n}"
+            },
+            {
+              "name": "Get list of images (grouped by type)",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{url}}/history-object/list-image?guid=acd19678a21d96936f37&id=73918&type=image&start=2026-07-27T13:00:00%2B07:00&end=2026-07-27T14:00:00%2B07:00",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "history-object",
+                    "list-image"
+                  ],
+                  "query": [
+                    {
+                      "key": "guid",
+                      "value": "acd19678a21d96936f37",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "id",
+                      "value": "73918",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "type",
+                      "value": "image"
+                    },
+                    {
+                      "key": "start",
+                      "value": "2026-07-27T13:00:00%2B07:00",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "end",
+                      "value": "2026-07-27T14:00:00%2B07:00",
+                      "description": "(Required) "
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Server",
+                  "value": "fasthttp"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 27 Jul 2026 08:16:55 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "5100"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"code\": 200,\n    \"data\": {\n        \"guid\": \"acd19678a21d96936f37\",\n        \"imgpath\": {\n            \"image\": [\n                \"2026072713/73918/image/130414398.jpg\",\n                \"2026072713/73918/image/130418345.jpg\",\n                \"2026072713/73918/image/130423325.jpg\",\n                \"2026072713/73918/image/130426042.jpg\",\n                \"2026072713/73918/image/130426671.jpg\",\n                \"2026072713/73918/image/130428026.jpg\",\n                \"2026072713/73918/image/130428500.jpg\",\n                \"2026072713/73918/image/130430836.jpg\",\n                \"2026072713/73918/image/130431312.jpg\",\n                \"2026072713/73918/image/130431421.jpg\",\n                \"2026072713/73918/image/130433637.jpg\",\n                \"2026072713/73918/image/130433776.jpg\",\n                \"2026072713/73918/image/130435476.jpg\",\n                \"2026072713/73918/image/130435841.jpg\",\n                \"2026072713/73918/image/130435898.jpg\",\n                \"2026072713/73918/image/130436308.jpg\",\n                \"2026072713/73918/image/130439815.jpg\",\n                \"2026072713/73918/image/130439957.jpg\",\n                \"2026072713/73918/image/130454923.jpg\",\n                \"2026072713/73918/image/130455055.jpg\",\n                \"2026072713/73918/image/130455250.jpg\",\n                \"2026072713/73918/image/130458232.jpg\",\n                \"2026072713/73918/image/130500371.jpg\",\n                \"2026072713/73918/image/130500459.jpg\",\n                \"2026072713/73918/image/130500713.jpg\",\n                \"2026072713/73918/image/130501345.jpg\",\n                \"2026072713/73918/image/130504167.jpg\",\n                \"2026072713/73918/image/130508134.jpg\",\n                \"2026072713/73918/image/130508667.jpg\",\n                \"2026072713/73918/image/130533263.jpg\",\n                \"2026072713/73918/image/130534055.jpg\",\n                \"2026072713/73918/image/131127786.jpg\",\n                \"2026072713/73918/image/131128578.jpg\",\n                \"2026072713/73918/image/131534790.jpg\",\n                \"2026072713/73918/image/131535055.jpg\",\n                \"2026072713/73918/image/131626776.jpg\",\n                \"2026072713/73918/image/131628312.jpg\",\n                \"2026072713/73918/image/131647532.jpg\",\n                \"2026072713/73918/image/131701013.jpg\",\n                \"2026072713/73918/image/131701331.jpg\",\n                \"2026072713/73918/image/131745453.jpg\",\n                \"2026072713/73918/image/131745918.jpg\",\n                \"2026072713/73918/image/132011448.jpg\",\n                \"2026072713/73918/image/132012052.jpg\",\n                \"2026072713/73918/image/132015451.jpg\",\n                \"2026072713/73918/image/132855674.jpg\",\n                \"2026072713/73918/image/132855766.jpg\",\n                \"2026072713/73918/image/133117132.jpg\",\n                \"2026072713/73918/image/133350259.jpg\",\n                \"2026072713/73918/image/133350697.jpg\",\n                \"2026072713/73918/image/133350969.jpg\",\n                \"2026072713/73918/image/133351971.jpg\",\n                \"2026072713/73918/image/133352496.jpg\",\n                \"2026072713/73918/image/133352848.jpg\",\n                \"2026072713/73918/image/133819576.jpg\",\n                \"2026072713/73918/image/133948434.jpg\",\n                \"2026072713/73918/image/134638677.jpg\",\n                \"2026072713/73918/image/134638795.jpg\",\n                \"2026072713/73918/image/134639197.jpg\",\n                \"2026072714/73918/image/140040812.jpg\",\n                \"2026072714/73918/image/140041365.jpg\",\n                \"2026072714/73918/image/140402832.jpg\",\n                \"2026072714/73918/image/140402957.jpg\",\n                \"2026072714/73918/image/140405046.jpg\",\n                \"2026072714/73918/image/140405408.jpg\",\n                \"2026072714/73918/image/140405634.jpg\",\n                \"2026072714/73918/image/140407434.jpg\",\n                \"2026072714/73918/image/140408088.jpg\",\n                \"2026072714/73918/image/140408621.jpg\",\n                \"2026072714/73918/image/140409533.jpg\",\n                \"2026072714/73918/image/140409790.jpg\",\n                \"2026072714/73918/image/140409928.jpg\",\n                \"2026072714/73918/image/140410927.jpg\",\n                \"2026072714/73918/image/140411130.jpg\",\n                \"2026072714/73918/image/140411207.jpg\",\n                \"2026072714/73918/image/140411358.jpg\",\n                \"2026072714/73918/image/140411963.jpg\",\n                \"2026072714/73918/image/140413841.jpg\",\n                \"2026072714/73918/image/140413934.jpg\",\n                \"2026072714/73918/image/140414102.jpg\",\n                \"2026072714/73918/image/140414714.jpg\",\n                \"2026072714/73918/image/140416345.jpg\",\n                \"2026072714/73918/image/140416440.jpg\",\n                \"2026072714/73918/image/140425631.jpg\",\n                \"2026072714/73918/image/140428417.jpg\",\n                \"2026072714/73918/image/140431657.jpg\",\n                \"2026072714/73918/image/140436891.jpg\",\n                \"2026072714/73918/image/140437035.jpg\",\n                \"2026072714/73918/image/140437424.jpg\",\n                \"2026072714/73918/image/140438733.jpg\",\n                \"2026072714/73918/image/140439520.jpg\",\n                \"2026072714/73918/image/140439927.jpg\",\n                \"2026072714/73918/image/140440329.jpg\",\n                \"2026072714/73918/image/140440519.jpg\",\n                \"2026072714/73918/image/140440654.jpg\",\n                \"2026072714/73918/image/140440854.jpg\",\n                \"2026072714/73918/image/140440971.jpg\",\n                \"2026072714/73918/image/140441341.jpg\",\n                \"2026072714/73918/image/140441457.jpg\",\n                \"2026072714/73918/image/140442259.jpg\",\n                \"2026072714/73918/image/140442796.jpg\",\n                \"2026072714/73918/image/140447020.jpg\",\n                \"2026072714/73918/image/140447115.jpg\",\n                \"2026072714/73918/image/140450016.jpg\",\n                \"2026072714/73918/image/140450282.jpg\",\n                \"2026072714/73918/image/140450581.jpg\",\n                \"2026072714/73918/image/140450690.jpg\",\n                \"2026072714/73918/image/140459773.jpg\",\n                \"2026072714/73918/image/140504296.jpg\",\n                \"2026072714/73918/image/140505562.jpg\",\n                \"2026072714/73918/image/140810697.jpg\",\n                \"2026072714/73918/image/140810822.jpg\",\n                \"2026072714/73918/image/140810980.jpg\",\n                \"2026072714/73918/image/140952453.jpg\",\n                \"2026072714/73918/image/140952809.jpg\",\n                \"2026072714/73918/image/141507006.jpg\",\n                \"2026072714/73918/image/141507667.jpg\",\n                \"2026072714/73918/image/143153739.jpg\",\n                \"2026072714/73918/image/143154204.jpg\",\n                \"2026072714/73918/image/143352319.jpg\",\n                \"2026072714/73918/image/143942173.jpg\",\n                \"2026072714/73918/image/143942523.jpg\",\n                \"2026072714/73918/image/144027082.jpg\",\n                \"2026072714/73918/image/144243986.jpg\",\n                \"2026072714/73918/image/144244437.jpg\",\n                \"2026072714/73918/image/144418528.jpg\",\n                \"2026072714/73918/image/145816661.jpg\",\n                \"2026072714/73918/image/145948782.jpg\"\n            ]\n        }\n    },\n    \"error\": false,\n    \"message\": \"success\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get image (RESTful, by path param)",
+          "request": {
+            "auth": {
+              "type": "jwt",
+              "jwt": [
+                {
+                  "key": "secret",
+                  "value": "In!54nG47Ra|-|45$14jAng4n80COrExtraCharactersToMakeIt256BitsLong",
+                  "type": "string"
+                },
+                {
+                  "key": "algorithm",
+                  "value": "HS256",
+                  "type": "string"
+                },
+                {
+                  "key": "isSecretBase64Encoded",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "payload",
+                  "value": "{}",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "queryParamKey",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "header",
+                  "value": "{}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "image/jpeg"
+              }
+            ],
+            "url": {
+              "raw": "{{url}}/history-object/image/:guid/:imgpath",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "history-object",
+                "image",
+                ":guid",
+                ":imgpath"
+              ],
+              "variable": [
+                {
+                  "key": "guid",
+                  "value": "acd19678a21d96936f37"
+                },
+                {
+                  "key": "imgpath",
+                  "value": "2026072713/73918/image/130414398.jpg"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "JPEG image",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "description": "Added as a part of security scheme: bearer",
+                    "key": "Authorization",
+                    "value": "Bearer <token>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "image/jpeg"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-object/:guid/images/:imgpath",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-object",
+                    ":guid",
+                    "images",
+                    ":imgpath"
+                  ],
+                  "variable": [
+                    {
+                      "key": "guid",
+                      "value": "irure anim nostrud dolor",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "imgpath",
+                      "value": "irure anim nostrud dolor",
+                      "description": "(Required) Relative image path, e.g. `2025071208/42/foto/hism.jpg`"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "text",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "image/jpeg"
+                }
+              ],
+              "cookie": [],
+              "body": "irure anim nostrud dolor"
+            },
+            {
+              "name": "Unauthorized",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "description": "Added as a part of security scheme: bearer",
+                    "key": "Authorization",
+                    "value": "Bearer <token>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-object/:guid/images/:imgpath",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-object",
+                    ":guid",
+                    "images",
+                    ":imgpath"
+                  ],
+                  "variable": [
+                    {
+                      "key": "guid",
+                      "value": "irure anim nostrud dolor",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "imgpath",
+                      "value": "irure anim nostrud dolor",
+                      "description": "(Required) Relative image path, e.g. `2025071208/42/foto/hism.jpg`"
+                    }
+                  ]
+                }
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"code\": 723058,\n  \"error\": false,\n  \"message\": \"consectetur adipisicing nostrud Lorem\",\n  \"data\": {}\n}"
+            },
+            {
+              "name": "Image not found",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "description": "Added as a part of security scheme: bearer",
+                    "key": "Authorization",
+                    "value": "Bearer <token>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-object/:guid/images/:imgpath",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-object",
+                    ":guid",
+                    "images",
+                    ":imgpath"
+                  ],
+                  "variable": [
+                    {
+                      "key": "guid",
+                      "value": "irure anim nostrud dolor",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "imgpath",
+                      "value": "irure anim nostrud dolor",
+                      "description": "(Required) Relative image path, e.g. `2025071208/42/foto/hism.jpg`"
+                    }
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"code\": 723058,\n  \"error\": false,\n  \"message\": \"consectetur adipisicing nostrud Lorem\",\n  \"data\": {}\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "history-video",
+      "item": [
+        {
+          "name": "Get list of videos (by guid and date range)",
+          "request": {
+            "auth": {
+              "type": "jwt",
+              "jwt": [
+                {
+                  "key": "secret",
+                  "value": "In!54nG47Ra|-|45$14jAng4n80COrExtraCharactersToMakeIt256BitsLong",
+                  "type": "string"
+                },
+                {
+                  "key": "algorithm",
+                  "value": "HS256",
+                  "type": "string"
+                },
+                {
+                  "key": "isSecretBase64Encoded",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "payload",
+                  "value": "{}",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "queryParamKey",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "header",
+                  "value": "{}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{url}}/history-video?guid=acd19678a21d96936f37&start=2026-07-27T13:00:00%2B07:00&end=2026-07-27T16:00:00%2B07:00",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "history-video"
+              ],
+              "query": [
+                {
+                  "key": "guid",
+                  "value": "acd19678a21d96936f37",
+                  "description": "(Required) "
+                },
+                {
+                  "key": "start",
+                  "value": "2026-07-27T13:00:00%2B07:00",
+                  "description": "(Required) "
+                },
+                {
+                  "key": "end",
+                  "value": "2026-07-27T16:00:00%2B07:00",
+                  "description": "(Required) "
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "description": "Added as a part of security scheme: bearer",
+                    "key": "Authorization",
+                    "value": "Bearer <token>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-video?guid=irure anim nostrud dolor&start=1991-08-19T21:44:54.168Z&end=1991-08-19T21:44:54.168Z",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-video"
+                  ],
+                  "query": [
+                    {
+                      "key": "guid",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "start",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    },
+                    {
+                      "key": "end",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"code\": 50242657,\n  \"error\": false,\n  \"message\": \"fugiat commodo\",\n  \"data\": [\n    \"Excepteur Lorem fugiat Ut\",\n    \"magna Excepteu\"\n  ]\n}"
+            },
+            {
+              "name": "Invalid input",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "description": "Added as a part of security scheme: bearer",
+                    "key": "Authorization",
+                    "value": "Bearer <token>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-video?guid=irure anim nostrud dolor&start=1991-08-19T21:44:54.168Z&end=1991-08-19T21:44:54.168Z",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-video"
+                  ],
+                  "query": [
+                    {
+                      "key": "guid",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "start",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    },
+                    {
+                      "key": "end",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    }
+                  ]
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"code\": 723058,\n  \"error\": false,\n  \"message\": \"consectetur adipisicing nostrud Lorem\",\n  \"data\": {}\n}"
+            },
+            {
+              "name": "Unauthorized",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "description": "Added as a part of security scheme: bearer",
+                    "key": "Authorization",
+                    "value": "Bearer <token>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-video?guid=irure anim nostrud dolor&start=1991-08-19T21:44:54.168Z&end=1991-08-19T21:44:54.168Z",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-video"
+                  ],
+                  "query": [
+                    {
+                      "key": "guid",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "start",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    },
+                    {
+                      "key": "end",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    }
+                  ]
+                }
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"code\": 723058,\n  \"error\": false,\n  \"message\": \"consectetur adipisicing nostrud Lorem\",\n  \"data\": {}\n}"
+            },
+            {
+              "name": "Get list of videos (by guid and date range)",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-video?guid=acd19640ab5696933760&start=2025-07-16T10:00:00%2B07:00&end=2025-07-16T11:00:00%2B07:00",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-video"
+                  ],
+                  "query": [
+                    {
+                      "key": "guid",
+                      "value": "acd19640ab5696933760",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "start",
+                      "value": "2025-07-16T10:00:00%2B07:00",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "end",
+                      "value": "2025-07-16T11:00:00%2B07:00",
+                      "description": "(Required) "
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Server",
+                  "value": "fasthttp"
+                },
+                {
+                  "key": "Date",
+                  "value": "Thu, 17 Jul 2025 05:55:47 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "1316"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"code\": 200,\n    \"data\": [\n        \"20250716100009.mp4\",\n        \"20250716100102.mp4\",\n        \"20250716100209.mp4\",\n        \"20250716100301.mp4\",\n        \"20250716100407.mp4\",\n        \"20250716100501.mp4\",\n        \"20250716100607.mp4\",\n        \"20250716100700.mp4\",\n        \"20250716100806.mp4\",\n        \"20250716100912.mp4\",\n        \"20250716101005.mp4\",\n        \"20250716101111.mp4\",\n        \"20250716101204.mp4\",\n        \"20250716101311.mp4\",\n        \"20250716101404.mp4\",\n        \"20250716101510.mp4\",\n        \"20250716101603.mp4\",\n        \"20250716101709.mp4\",\n        \"20250716101802.mp4\",\n        \"20250716101909.mp4\",\n        \"20250716102002.mp4\",\n        \"20250716102108.mp4\",\n        \"20250716102201.mp4\",\n        \"20250716102307.mp4\",\n        \"20250716102400.mp4\",\n        \"20250716102507.mp4\",\n        \"20250716102613.mp4\",\n        \"20250716102706.mp4\",\n        \"20250716102812.mp4\",\n        \"20250716102905.mp4\",\n        \"20250716103011.mp4\",\n        \"20250716103104.mp4\",\n        \"20250716103210.mp4\",\n        \"20250716103303.mp4\",\n        \"20250716103410.mp4\",\n        \"20250716103503.mp4\",\n        \"20250716103609.mp4\",\n        \"20250716103702.mp4\",\n        \"20250716103808.mp4\",\n        \"20250716103901.mp4\",\n        \"20250716104007.mp4\",\n        \"20250716104100.mp4\",\n        \"20250716104207.mp4\",\n        \"20250716104300.mp4\",\n        \"20250716104406.mp4\",\n        \"20250716104512.mp4\",\n        \"20250716104605.mp4\",\n        \"20250716104711.mp4\",\n        \"20250716104804.mp4\",\n        \"20250716104910.mp4\",\n        \"20250716105003.mp4\",\n        \"20250716105109.mp4\",\n        \"20250716105202.mp4\",\n        \"20250716105308.mp4\",\n        \"20250716105401.mp4\",\n        \"20250716105508.mp4\",\n        \"20250716105601.mp4\",\n        \"20250716105707.mp4\",\n        \"20250716105800.mp4\",\n        \"20250716105906.mp4\"\n    ],\n    \"error\": false,\n    \"message\": \"success\"\n}"
+            },
+            {
+              "name": "Get list of videos (by guid and date range)",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{url}}/history-video?guid=acd19678a21d96936f37&start=2026-07-27T13:00:00%2B07:00&end=2026-07-27T16:00:00%2B07:00",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "history-video"
+                  ],
+                  "query": [
+                    {
+                      "key": "guid",
+                      "value": "acd19678a21d96936f37",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "start",
+                      "value": "2026-07-27T13:00:00%2B07:00",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "end",
+                      "value": "2026-07-27T16:00:00%2B07:00",
+                      "description": "(Required) "
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Server",
+                  "value": "fasthttp"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 27 Jul 2026 08:52:16 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "98"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"code\": 200,\n    \"data\": [\n        \"20260727155132.mp4\",\n        \"20260727155208.mp4\"\n    ],\n    \"error\": false,\n    \"message\": \"success\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get video file (RESTful, by filename only)",
+          "request": {
+            "auth": {
+              "type": "jwt",
+              "jwt": [
+                {
+                  "key": "secret",
+                  "value": "In!54nG47Ra|-|45$14jAng4n80COrExtraCharactersToMakeIt256BitsLong",
+                  "type": "string"
+                },
+                {
+                  "key": "algorithm",
+                  "value": "HS256",
+                  "type": "string"
+                },
+                {
+                  "key": "isSecretBase64Encoded",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "payload",
+                  "value": "{}",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "queryParamKey",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "header",
+                  "value": "{}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Range",
+                "value": "irure anim nostrud dolor",
+                "description": "HTTP Range header for partial download/seek (e.g. \"bytes=0-1023\")"
+              },
+              {
+                "key": "Accept",
+                "value": "video/mp4"
+              }
+            ],
+            "url": {
+              "raw": "{{url}}/history-video/:guid/:filename",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "history-video",
+                ":guid",
+                ":filename"
+              ],
+              "variable": [
+                {
+                  "key": "guid",
+                  "value": "acd19678a21d96936f37",
+                  "description": "(Required) "
+                },
+                {
+                  "key": "filename",
+                  "value": "20260727155132.mp4",
+                  "description": "(Required) Video filename, e.g. 20250712143025.mp4"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "MP4 video file",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "description": "Added as a part of security scheme: bearer",
+                    "key": "Authorization",
+                    "value": "Bearer <token>"
+                  },
+                  {
+                    "description": "HTTP Range header for partial download/seek (e.g. \"bytes=0-1023\")",
+                    "key": "Range",
+                    "value": "irure anim nostrud dolor"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "video/mp4"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-video/:guid/:filename",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-video",
+                    ":guid",
+                    ":filename"
+                  ],
+                  "variable": [
+                    {
+                      "key": "guid",
+                      "value": "irure anim nostrud dolor",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "filename",
+                      "value": "irure anim nostrud dolor",
+                      "description": "(Required) Video filename, e.g. 20250712143025.mp4"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "text",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "video/mp4"
+                }
+              ],
+              "cookie": [],
+              "body": "irure anim nostrud dolor"
+            },
+            {
+              "name": "Partial video stream (by HTTP Range)",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "description": "Added as a part of security scheme: bearer",
+                    "key": "Authorization",
+                    "value": "Bearer <token>"
+                  },
+                  {
+                    "description": "HTTP Range header for partial download/seek (e.g. \"bytes=0-1023\")",
+                    "key": "Range",
+                    "value": "irure anim nostrud dolor"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "video/mp4"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-video/:guid/:filename",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-video",
+                    ":guid",
+                    ":filename"
+                  ],
+                  "variable": [
+                    {
+                      "key": "guid",
+                      "value": "irure anim nostrud dolor",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "filename",
+                      "value": "irure anim nostrud dolor",
+                      "description": "(Required) Video filename, e.g. 20250712143025.mp4"
+                    }
+                  ]
+                }
+              },
+              "status": "Partial Content",
+              "code": 206,
+              "_postman_previewlanguage": "text",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "video/mp4"
+                }
+              ],
+              "cookie": [],
+              "body": "irure anim nostrud dolor"
+            },
+            {
+              "name": "Unauthorized",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "description": "Added as a part of security scheme: bearer",
+                    "key": "Authorization",
+                    "value": "Bearer <token>"
+                  },
+                  {
+                    "description": "HTTP Range header for partial download/seek (e.g. \"bytes=0-1023\")",
+                    "key": "Range",
+                    "value": "irure anim nostrud dolor"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-video/:guid/:filename",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-video",
+                    ":guid",
+                    ":filename"
+                  ],
+                  "variable": [
+                    {
+                      "key": "guid",
+                      "value": "irure anim nostrud dolor",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "filename",
+                      "value": "irure anim nostrud dolor",
+                      "description": "(Required) Video filename, e.g. 20250712143025.mp4"
+                    }
+                  ]
+                }
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"code\": 723058,\n  \"error\": false,\n  \"message\": \"consectetur adipisicing nostrud Lorem\",\n  \"data\": {}\n}"
+            },
+            {
+              "name": "Video not found",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "description": "Added as a part of security scheme: bearer",
+                    "key": "Authorization",
+                    "value": "Bearer <token>"
+                  },
+                  {
+                    "description": "HTTP Range header for partial download/seek (e.g. \"bytes=0-1023\")",
+                    "key": "Range",
+                    "value": "irure anim nostrud dolor"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-video/:guid/:filename",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-video",
+                    ":guid",
+                    ":filename"
+                  ],
+                  "variable": [
+                    {
+                      "key": "guid",
+                      "value": "irure anim nostrud dolor",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "filename",
+                      "value": "irure anim nostrud dolor",
+                      "description": "(Required) Video filename, e.g. 20250712143025.mp4"
+                    }
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"code\": 723058,\n  \"error\": false,\n  \"message\": \"consectetur adipisicing nostrud Lorem\",\n  \"data\": {}\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "history-image",
+      "item": [
+        {
+          "name": "List image files by ID and time range (per hour folder)",
+          "request": {
+            "auth": {
+              "type": "jwt",
+              "jwt": [
+                {
+                  "key": "secret",
+                  "value": "In!54nG47Ra|-|45$14jAng4n80COrExtraCharactersToMakeIt256BitsLong",
+                  "type": "string"
+                },
+                {
+                  "key": "algorithm",
+                  "value": "HS256",
+                  "type": "string"
+                },
+                {
+                  "key": "isSecretBase64Encoded",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "payload",
+                  "value": "{}",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "queryParamKey",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "header",
+                  "value": "{}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{url}}/history-image/list-image?guid=acd19678a21c96930f99&start=2026-07-27T01:00:00%2B07:00&end=2026-07-27T18:00:00%2B07:00",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "history-image",
+                "list-image"
+              ],
+              "query": [
+                {
+                  "key": "guid",
+                  "value": "acd19678a21c96930f99",
+                  "description": "(Required) "
+                },
+                {
+                  "key": "start",
+                  "value": "2026-07-27T01:00:00%2B07:00",
+                  "description": "(Required) "
+                },
+                {
+                  "key": "end",
+                  "value": "2026-07-27T18:00:00%2B07:00",
+                  "description": "(Required) "
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "description": "Added as a part of security scheme: bearer",
+                    "key": "Authorization",
+                    "value": "Bearer <token>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-image/list-image?id=irure anim nostrud dolor&start=1991-08-19T21:44:54.168Z&end=1991-08-19T21:44:54.168Z",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-image",
+                    "list-image"
+                  ],
+                  "query": [
+                    {
+                      "key": "id",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "start",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    },
+                    {
+                      "key": "end",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"code\": 50242657,\n  \"error\": false,\n  \"message\": \"fugiat commodo\",\n  \"data\": [\n    \"Excepteur Lorem fugiat Ut\",\n    \"magna Excepteu\"\n  ]\n}"
+            },
+            {
+              "name": "Invalid input",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "description": "Added as a part of security scheme: bearer",
+                    "key": "Authorization",
+                    "value": "Bearer <token>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-image/list-image?id=irure anim nostrud dolor&start=1991-08-19T21:44:54.168Z&end=1991-08-19T21:44:54.168Z",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-image",
+                    "list-image"
+                  ],
+                  "query": [
+                    {
+                      "key": "id",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "start",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    },
+                    {
+                      "key": "end",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    }
+                  ]
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"code\": 723058,\n  \"error\": false,\n  \"message\": \"consectetur adipisicing nostrud Lorem\",\n  \"data\": {}\n}"
+            },
+            {
+              "name": "Unauthorized",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "description": "Added as a part of security scheme: bearer",
+                    "key": "Authorization",
+                    "value": "Bearer <token>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-image/list-image?id=irure anim nostrud dolor&start=1991-08-19T21:44:54.168Z&end=1991-08-19T21:44:54.168Z",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-image",
+                    "list-image"
+                  ],
+                  "query": [
+                    {
+                      "key": "id",
+                      "value": "irure anim nostrud dolor"
+                    },
+                    {
+                      "key": "start",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    },
+                    {
+                      "key": "end",
+                      "value": "1991-08-19T21:44:54.168Z"
+                    }
+                  ]
+                }
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"code\": 723058,\n  \"error\": false,\n  \"message\": \"consectetur adipisicing nostrud Lorem\",\n  \"data\": {}\n}"
+            },
+            {
+              "name": "List image files by ID and time range (per hour folder)",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-image/list-image?guid=acd19619ab8f9693c5d1&start=2025-07-16T10:00:00%2B07:00&end=2025-07-16T11:00:00%2B07:00",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-image",
+                    "list-image"
+                  ],
+                  "query": [
+                    {
+                      "key": "guid",
+                      "value": "acd19619ab8f9693c5d1",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "start",
+                      "value": "2025-07-16T10:00:00%2B07:00",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "end",
+                      "value": "2025-07-16T11:00:00%2B07:00",
+                      "description": "(Required) "
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Server",
+                  "value": "fasthttp"
+                },
+                {
+                  "key": "Date",
+                  "value": "Thu, 17 Jul 2025 08:42:08 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "98"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"code\": 200,\n    \"data\": [\n        \"acd19619ab8f9693c5d1/20250716105555.jpg\"\n    ],\n    \"error\": false,\n    \"message\": \"success\"\n}"
+            },
+            {
+              "name": "List image files by ID and time range (per hour folder)",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{url}}/history-image/list-image?guid=acd19678a21c96930f99&start=2026-07-27T01:00:00%2B07:00&end=2026-07-27T18:00:00%2B07:00",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "history-image",
+                    "list-image"
+                  ],
+                  "query": [
+                    {
+                      "key": "guid",
+                      "value": "acd19678a21c96930f99",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "start",
+                      "value": "2026-07-27T01:00:00%2B07:00",
+                      "description": "(Required) "
+                    },
+                    {
+                      "key": "end",
+                      "value": "2026-07-27T18:00:00%2B07:00",
+                      "description": "(Required) "
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Server",
+                  "value": "fasthttp"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 27 Jul 2026 09:07:49 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "99"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"code\": 200,\n    \"data\": [\n        \"acd19678a21c96930f99/2026072716/0549.jpg\"\n    ],\n    \"error\": false,\n    \"message\": \"success\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get image by GUID and relative path (RESTful)",
+          "request": {
+            "auth": {
+              "type": "jwt",
+              "jwt": [
+                {
+                  "key": "secret",
+                  "value": "In!54nG47Ra|-|45$14jAng4n80COrExtraCharactersToMakeIt256BitsLong",
+                  "type": "string"
+                },
+                {
+                  "key": "algorithm",
+                  "value": "HS256",
+                  "type": "string"
+                },
+                {
+                  "key": "isSecretBase64Encoded",
+                  "value": false,
+                  "type": "boolean"
+                },
+                {
+                  "key": "payload",
+                  "value": "{}",
+                  "type": "string"
+                },
+                {
+                  "key": "addTokenTo",
+                  "value": "header",
+                  "type": "string"
+                },
+                {
+                  "key": "headerPrefix",
+                  "value": "Bearer",
+                  "type": "string"
+                },
+                {
+                  "key": "queryParamKey",
+                  "value": "token",
+                  "type": "string"
+                },
+                {
+                  "key": "header",
+                  "value": "{}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "image/jpeg"
+              }
+            ],
+            "url": {
+              "raw": "{{url}}/history-image/:imgpath",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "history-image",
+                ":imgpath"
+              ],
+              "variable": [
+                {
+                  "key": "imgpath",
+                  "value": "acd19678a21c96930f99/2026072716/0549.jpg",
+                  "description": "(Required) Relative image path, e.g. `2025071208/42/foto/hism.jpg`"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "JPEG image file",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "description": "Added as a part of security scheme: bearer",
+                    "key": "Authorization",
+                    "value": "Bearer <token>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "image/jpeg"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-image/:imgpath",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-image",
+                    ":imgpath"
+                  ],
+                  "variable": [
+                    {
+                      "key": "imgpath",
+                      "value": "irure anim nostrud dolor",
+                      "description": "(Required) Relative image path, e.g. `2025071208/42/foto/hism.jpg`"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "text",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "image/jpeg"
+                }
+              ],
+              "cookie": [],
+              "body": "irure anim nostrud dolor"
+            },
+            {
+              "name": "Unauthorized",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "description": "Added as a part of security scheme: bearer",
+                    "key": "Authorization",
+                    "value": "Bearer <token>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-image/:imgpath",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-image",
+                    ":imgpath"
+                  ],
+                  "variable": [
+                    {
+                      "key": "imgpath",
+                      "value": "irure anim nostrud dolor",
+                      "description": "(Required) Relative image path, e.g. `2025071208/42/foto/hism.jpg`"
+                    }
+                  ]
+                }
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"code\": 723058,\n  \"error\": false,\n  \"message\": \"consectetur adipisicing nostrud Lorem\",\n  \"data\": {}\n}"
+            },
+            {
+              "name": "Image not found",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "description": "Added as a part of security scheme: bearer",
+                    "key": "Authorization",
+                    "value": "Bearer <token>"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/history-image/:imgpath",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "history-image",
+                    ":imgpath"
+                  ],
+                  "variable": [
+                    {
+                      "key": "imgpath",
+                      "value": "irure anim nostrud dolor",
+                      "description": "(Required) Relative image path, e.g. `2025071208/42/foto/hism.jpg`"
+                    }
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"code\": 723058,\n  \"error\": false,\n  \"message\": \"consectetur adipisicing nostrud Lorem\",\n  \"data\": {}\n}"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{bearerToken}}",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8989"
+    },
+    {
+      "key": "url",
+      "value": ""
+    }
+  ]
+}

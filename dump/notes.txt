@@ -1,0 +1,36 @@
+get titik2 lokasi orang di range 1 menit
+curl --location 'http://192.168.88.248:8989/history-object?guid=acd19678a21e969320a6&id=74028&type=json&start=2026-07-31T13%3A59%3A00%2B07%3A00&end=2026-07-31T14%3A00%3A00%2B07%3A00' \
+--header 'Accept: application/json' \
+--header 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.e30.-4ekKPNbOvrbJKo8kJHOum_oVQsheL5lGsHj_SMl_k4'
+
+
+responnya di . C:\xampp\htdocs\riset\heatmap-aibox-icode-1\response-list-titik-orang.json
+
+
+get list images.
+curl --location 'http://192.168.88.248:8989/history-object/list-image?guid=acd19678a21e969320a6&id=74039&type=ori_image&start=2026-07-27T13%3A00%3A00%2B07%3A00&end=2026-07-31T13%3A00%3A00%2B07%3A00' \
+--header 'Accept: application/json' \
+--header 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.e30.-4ekKPNbOvrbJKo8kJHOum_oVQsheL5lGsHj_SMl_k4'
+
+responsnya di .
+C:\xampp\htdocs\riset\heatmap-aibox-icode-1\response-get-list-images.json
+
+get mendapatkan gambar jpg dari path 
+curl --location 'http://192.168.88.248:8989/history-object/image/acd19678a21e969320a6/2026073113/74039/ori_image/135922078.jpg' \
+--header 'Accept: image/jpeg' \
+--header 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.e30.-4ekKPNbOvrbJKo8kJHOum_oVQsheL5lGsHj_SMl_k4'
+
+hasilnya gambar jpg.
+
+
+
+saya mau buatkan api untuk langsung mendapatkan gambar heatmap gausian, dan list gambar
+misal saya input camera guid nya kemudian saya minta 10 last gambar.
+maka akan ada 10 list sesuai dengan jam nya.
+kemudian dari list tersebut saya get images, maka saya akan ada gambar yang sudah ada heatmapnya. walau gambar aslinya ada per 5 menit, tapi untuk gausian titiknyua ambil 1 menit terakhir aja dari jam hasil respon list images. supaya tidak berat.
+
+
+
+
+ini detail api nya
+C:\xampp\htdocs\riset\heatmap-aibox-icode-1\NVR-History Object & Video REST API_v1.postman_collection.json
